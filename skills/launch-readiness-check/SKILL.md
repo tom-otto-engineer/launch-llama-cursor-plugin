@@ -1,6 +1,6 @@
 ---
 name: launch-readiness-check
-description: Audit a product URL before launch (meta tags, Open Graph, favicon, pricing, social proof and more) with the Launch Llama MCP, then fix what it finds in the codebase. Use when someone is about to launch or asks "is my site ready to launch?".
+description: Audit a product URL before launch (meta tags, Open Graph, favicon, pricing, social proof and more) with the Launch Llama Tools MCP, then fix what it finds in the codebase. Use when someone is about to launch or asks "is my site ready to launch?".
 ---
 
 # Launch readiness check

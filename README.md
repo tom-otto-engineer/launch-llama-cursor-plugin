@@ -1,6 +1,6 @@
-# Launch Llama for Cursor
+# Launch Llama Tools MCP for Cursor
 
-Launch your product without leaving Cursor. This plugin connects Cursor to the [Launch Llama](https://tools.launchllama.co) MCP server and adds skills for the jobs founders do around a launch.
+Launch your product without leaving Cursor. This plugin connects Cursor to the [Launch Llama Tools](https://tools.launchllama.co) MCP server and adds skills for the jobs founders do around a launch.
 
 ## What you get
 
@@ -10,9 +10,9 @@ Launch your product without leaving Cursor. This plugin connects Cursor to the [
 |---|---|
 | `check_launch_readiness` | Audits a URL for meta tags, Open Graph, favicon, pricing and more |
 | `list_launch_directories`, `plan_directory_campaign` | Where to launch and in what order |
-| `search_products`, `get_top_products`, `get_product`, `list_categories` | Search the live Launch Llama tools directory |
+| `search_products`, `get_top_products`, `get_product`, `list_categories` | Search the live Launch Llama Tools directory |
 | `submit_product`, `get_submission` | Open a free listing draft (the founder finishes it by email) |
-| `get_badge_snippet`, `verify_badge` | Add and verify the Launch Llama badge |
+| `get_badge_snippet`, `verify_badge` | Add and verify the Launch Llama Tools badge |
 | `get_newsletter_ad_options`, `get_first_users_report` | Newsletter ads and first-users ideas |
 
 **Skills**
