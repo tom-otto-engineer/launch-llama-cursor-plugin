@@ -25,6 +25,21 @@ Launch your product without leaving Cursor. This plugin connects Cursor to the [
 
 - `launch-llama.mdc`: guardrails so the agent uses real data and never publishes or pays for you
 
+## Install in Claude Code
+
+Add it as a plugin (MCP server plus skills):
+
+```
+/plugin marketplace add tom-otto-engineer/launch-llama-cursor-plugin
+/plugin install launch-llama-tools-mcp@launch-llama-tools
+```
+
+Or add only the MCP server:
+
+```
+claude mcp add --transport http launch-llama-tools https://tools.launchllama.co/mcp
+```
+
 ## Install
 
 Install from [Cursor Directory](https://cursor.directory), or add the server by hand in `~/.cursor/mcp.json`:
