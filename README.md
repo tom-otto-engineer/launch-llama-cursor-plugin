@@ -1,6 +1,6 @@
 # Launch Llama Tools MCP for Cursor
 
-Launch your product without leaving Cursor. This plugin connects Cursor to the [Launch Llama Tools](https://tools.launchllama.co) MCP server and adds skills for the jobs founders do around a launch.
+Everything you need to launch your product, on autopilot, without leaving Cursor. This plugin connects Cursor to the [Launch Llama Tools](https://tools.launchllama.co) MCP server and adds skills for the jobs founders do around a launch.
 
 ## What you get
 
