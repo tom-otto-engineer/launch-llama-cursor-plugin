@@ -4,7 +4,7 @@
 Everything you need to launch your product, on autopilot.
 
 ## Description
-Everything you need to launch your product, on autopilot. Launch Llama Tools MCP lets Claude, Cursor or any MCP client check your launch readiness, list you free on Launch Llama Tools and submit you hands-off to up to 238 directories. It tracks every backlink and your domain authority, with alerts when something changes. Then we push your launch to 70,000+ founders via our newsletter network, X, LinkedIn, Instagram, Threads, Medium and our blog.
+Everything you need to launch your product, on autopilot. Launch Llama Tools MCP lets Claude, Cursor or any MCP client check your launch readiness, list you free on Launch Llama Tools and submit you hands-off to up to 121 directories. It tracks every backlink and your domain authority, with alerts when something changes. Then we push your launch to 70,000+ founders via our newsletter network, X, LinkedIn, Instagram, Threads, Medium and our blog.
 
 Remote Streamable HTTP endpoint: https://tools.launchllama.co/mcp. No install and no API key: the catalog tools work without sign-in. Founder tools (your listings, analytics, directory auto-submit) sign in with OAuth at https://tools.launchllama.co/mcp/founder.
 
@@ -15,7 +15,7 @@ None. The public endpoint needs no environment variables or API keys.
 Marketing & Social
 
 ## Features
-- Hands-off submission to up to 238 directories (founder sign-in)
+- Hands-off submission to up to 121 directories (founder sign-in)
 - Backlink and domain authority tracking with alerts (founder sign-in)
 - Launch score and prioritised fixes for any URL (launch_kit)
 - Launch readiness check before you submit (check_launch_readiness)
